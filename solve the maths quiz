@@ -1,0 +1,22 @@
+import random
+
+operators = ["+" , "-" , "*" , "**"]
+min_number = 3
+max_number = 25
+
+
+def application():
+    operator = random.choice(operators)
+    left_operand = random.randint(min_number,max_number)
+    right_operand = random.randint(min_number,max_number)
+    expression = str(left_operand) + operator + str(right_operand)
+    answer = input(f"What is  {expression}\n ")
+    
+    if int(answer) == int(eval(expression)) :
+        print("yes you are correct !!!\n")
+
+    else :
+        application()
+
+application()
+
